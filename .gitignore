@@ -3,3 +3,5 @@
 /nbproject/private/
 pbd400.db
 test.db
+config.bat
+node_modules
